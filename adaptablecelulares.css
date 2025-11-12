@@ -1,0 +1,66 @@
+body {
+ margin: 0px;
+ padding: 0px;
+ background-color: #990000;
+}
+@media (max-width: 1024px) {
+ body {
+ background-color: #3333FF;
+ }
+}
+@media (max-width: 768px) {
+ body {
+ background-color: #FF33FF;
+ }
+
+p {
+color: #ff0000;
+font-size:25px;
+}
+article {
+color: #0000ff;
+font-size:25px;
+}
+p.nombre{
+color: #00ff00;
+font-size:15px;
+}
+p.medida{
+color: #00dd00;
+font-size:35px;
+}
+p.descricion {
+color: #00aa00;
+font-size:35px;
+}
+span {
+color: #FF0000;
+font-family: "Arial Black";
+font-style:style;
+}
+sub span {
+color: #FF0000;
+font-size: 30px;
+font-family: "Arial Black";
+font-style:style;
+}
+p.descripcion{
+overflow: scroll; 
+ width: 400px;
+ height: 500px;
+
+ background-color: #11cc55;
+}
+
+nav{
+    color: #24968c;
+font-size: 30px;
+font-family: "Arial Black";
+}
+section{display: block}
+}
+@media (max-width: 480px) {
+ body {background-color: #339933;}
+@media (max-width: 320px) {
+ body { background-color: #CCCCCC;}
+}}
