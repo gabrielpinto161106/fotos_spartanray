@@ -1,0 +1,47 @@
+p {
+color: #ff0000;
+font-size:50px;
+}
+article {
+color: #0000ff;
+font-size:50px;
+}
+p.nombre{
+color: #00ff00;
+font-size:35px;
+}
+p.medida{
+color: #00dd00;
+font-size:35px;
+}
+p.descricion {
+color: #00aa00;
+font-size:35px;
+}
+span {
+color: #FF0000;
+font-size: 80px;
+font-family: "Arial Black";
+font-style:style;
+}
+sub span {
+color: #FF0000;
+font-size: 80px;
+font-family: "Arial Black";
+font-style:style;
+}
+p.descripcion{
+overflow: scroll; 
+ width: 400px;
+ height: 500px;
+
+ background-color: #11cc55;
+}
+
+nav{
+    color: #24968c;
+font-size: 80px;
+font-family: "Arial Black";
+}
+section{display: block}
+ 
